@@ -15,6 +15,8 @@ A practical directory of AI tools with official links, intended use cases, and t
 9. **Replicate** — Hosted model inference and deployment APIs. [Official site](https://replicate.com/)
 10. **Together AI** — Hosted open-model inference and fine-tuning services. [Official site](https://www.together.ai/)
 
+11. **SealedIn** - Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery. [Official site](https://sealedin.ai/)
+
 ## How to evaluate a tool
 
 Compare official documentation, model limitations, data-use policy, latency, pricing, rate limits, export options, and support before adopting a tool. Avoid copying credentials into untrusted websites.
